@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PFZ Solar | Parque Fotovoltaico Zárate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    
+                    <g class="loader-rays">
+                        <path d="M100 10 L100 45" stroke="#0F2A44" stroke-width="8" stroke-linecap="round" class="ray ray-1"/>
+                        <path d="M60 25 L75 55" stroke="#0F2A44" stroke-width="8" stroke-linecap="round" class="ray ray-2"/>
+                        <path d="M140 25 L125 55" stroke="#0F2A44" stroke-width="8" stroke-linecap="round" class="ray ray-3"/>
+                        <path d="M30 50 L55 70" stroke="#0F2A44" stroke-width="8" stroke-linecap="round" class="ray ray-4"/>
+                        <path d="M170 50 L145 70" stroke="#0F2A44" stroke-width="8" stroke-linecap="round" class="ray ray-5"/>
+                    </g>
+                    
+                    <path d="M100 60 L40 130 L70 130 L100 90 L130 130 L160 130 L100 60Z" fill="#0F2A44" class="loader-mountain"/>
+                    <rect x="40" y="130" width="120" height="20" fill="#0F2A44" class="loader-base"/>
+                </svg>
+            </div>
+            <div class="loader-text">
+                <span class="loader-brand">PFZ SOLAR</span>
+                <span class="loader-tagline">Parque Fotovoltaico Zarate</span>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-progress-bar" id="loader-progress-bar"></div>
+            </div>
+            <div class="loader-counter">
+                <span id="loader-percent">0</span>%
+            </div>
+        </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">PFZ</span>
+                <span class="logo-solar">SOLAR</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#proyecto" class="nav-link">El Proyecto</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#valores" class="nav-link">Valores</a></li>
+                <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="img/panel 1.avif" alt="Parque Solar PFZ Zarate">
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-tag hero-animate" data-delay="0">
+                <span>Cooperativa Electrica de Zarate</span>
+            </div>
+            <h1 class="hero-title hero-animate" data-delay="150">
+                Energia limpia<br>para el futuro
+            </h1>
+            <p class="hero-subtitle hero-animate" data-delay="300">
+                Generacion de energia renovable integrada al sistema energetico, fortaleciendo el desarrollo productivo y social del territorio.
+            </p>
+            <div class="hero-buttons hero-animate" data-delay="450">
+                <a href="#proyecto" class="btn btn-primary">Conocer el Proyecto</a>
+                <a href="#galeria" class="btn btn-outline">Ver Galeria</a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- sobre nosotros Section -->
+    <section class="about" id="proyecto">
+        <div class="about-container">
+            <div class="about-header">
+                <span class="section-tag animate-on-scroll">Nuestra Historia</span>
+                <h2 class="section-title animate-on-scroll">Desde 1935 construyendo comunidad</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content animate-on-scroll">
+                    <p class="about-text">
+                        La Cooperativa de Electricidad y Servicios Anexos Ltda. de Zárate fue fundada el 12 de mayo de 1935 por un grupo de hombres y mujeres que, mediante el trabajo colectivo, generaron una alternativa solidaria para el suministro de energía eléctrica.
+                    </p>
+                    <p class="about-text">
+                        Hoy, frente a un sistema energético en transformación, la Cooperativa da un paso más mediante la producción de energía renovable de forma local, integrada y confiable.
+                    </p>
+                </div>
+                <div class="about-image animate-on-scroll">
+                    <img src="img/panel 2.avif" alt="Instalación de paneles solares">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mision y Vision -->
+    <section class="mission-vision">
+        <div class="mv-container">
+            <div class="mv-card animate-on-scroll">
+                <div class="mv-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>
+                        <circle cx="12" cy="12" r="4"/>
+                    </svg>
+                </div>
+                <h3 class="mv-title">Visión</h3>
+                <p class="mv-text">
+                    Ser el referente regional en la generación de energía solar, integrada al sistema energético de manera responsable y planificada, como parte del desarrollo productivo y territorial de largo plazo.
+                </p>
+            </div>
+            <div class="mv-card animate-on-scroll">
+                <div class="mv-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <h3 class="mv-title">Misión</h3>
+                <p class="mv-text">
+                    Desarrollar y operar generación de energía solar como parte de la ampliación de servicios de la Cooperativa, fortaleciendo el sistema energético local y acompañando el crecimiento productivo y social del territorio.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Datos Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item animate-on-scroll">
+                <span class="stat-number" data-target="90">0</span>
+                <span class="stat-label">Años de Historia</span>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <span class="stat-number" data-target="100">0</span>
+                <span class="stat-suffix">%</span>
+                <span class="stat-label">Energía Limpia</span>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <span class="stat-number" data-target="5000">0</span>
+                <span class="stat-label">Paneles Solares</span>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <span class="stat-number" data-target="2">0</span>
+                <span class="stat-suffix">MW</span>
+                <span class="stat-label">Capacidad Instalada</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- galeria section -->
+    <section class="gallery" id="galeria">
+        <div class="gallery-header">
+            <span class="section-tag animate-on-scroll">Galería</span>
+            <h2 class="section-title animate-on-scroll">El Parque Solar en Imágenes</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item large animate-on-scroll" data-index="0">
+                <img src="img/panel 3.jfif" alt="Vista aérea del parque solar">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Vista Aérea del Parque</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-index="1">
+                <img src="img/panel 4.jpg" alt="Detalle de paneles solares">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Tecnología Fotovoltaica</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-index="2">
+                <img src="img/panel 5.jpg" alt="Equipo de instalación">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Equipo de Trabajo</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-index="3">
+                <img src="img/panel 6.avif" alt="Infraestructura eléctrica">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Infraestructura Eléctrica</span>
+                </div>
+            </div>
+            <div class="gallery-item wide animate-on-scroll" data-index="4">
+                <img src="img/panel 7.jpeg" alt="Filas de paneles solares">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Campo Fotovoltaico</span>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll" data-index="5">
+                <img src="img/panel 8.jpg" alt="Centro de control">
+                <div class="gallery-overlay">
+                    <span class="gallery-caption">Centro de Control</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Cerrar">&times;</button>
+        <button class="lightbox-prev" aria-label="Anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6"/>
+            </svg>
+        </button>
+        <button class="lightbox-next" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6"/>
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img src="img/panel 1.avif" alt="" id="lightbox-img">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+        <div class="lightbox-counter">
+            <span id="lightbox-current">1</span> / <span id="lightbox-total">6</span>
+        </div>
+    </div>
+
+    <!-- valores section -->
+    <section class="values" id="valores">
+        <div class="values-container">
+            <div class="values-header">
+                <span class="section-tag animate-on-scroll">Nuestros Pilares</span>
+                <h2 class="section-title animate-on-scroll">Valores que nos Definen</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card animate-on-scroll">
+                    <div class="value-number">01</div>
+                    <h4 class="value-title">Transparencia y Claridad</h4>
+                    <p class="value-text">Comunicar de manera clara y verificable cómo funciona la generación solar, sus alcances y límites.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-number">02</div>
+                    <h4 class="value-title">Participación Colectiva</h4>
+                    <p class="value-text">Tomar decisiones desde una lógica cooperativa, entendiendo la energía como una construcción colectiva.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-number">03</div>
+                    <h4 class="value-title">Eficiencia Energética</h4>
+                    <p class="value-text">Desarrollar y operar infraestructura de manera responsable, optimizando recursos y asegurando sostenibilidad.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-number">04</div>
+                    <h4 class="value-title">Calidad y Confiabilidad</h4>
+                    <p class="value-text">Producir energía estable, segura y confiable para quienes dependen del sistema.</p>
+                </div>
+                <div class="value-card animate-on-scroll">
+                    <div class="value-number">05</div>
+                    <h4 class="value-title">Compromiso Local</h4>
+                    <p class="value-text">Utilizar la generación energética como herramienta para fortalecer el desarrollo productivo y la calidad de vida del territorio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg">
+            <img src="img/panel 1.avif" alt="Parque solar al amanecer">
+        </div>
+        <div class="cta-overlay"></div>
+        <div class="cta-content animate-on-scroll">
+            <h2 class="cta-title">Energía limpia para las generaciones futuras</h2>
+            <p class="cta-text">Formá parte de la transformación energética de Zárate</p>
+            <a href="#contacto" class="btn btn-primary btn-large">Contactanos</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="contact-container">
+            <div class="contact-info animate-on-scroll">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">Hablemos sobre el futuro energético</h2>
+                <p class="contact-description">
+                    Si tenés consultas sobre el proyecto o querés conocer más sobre cómo participar de la transición energética, estamos para ayudarte.
+                </p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>Zárate, Buenos Aires, Argentina</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                        </svg>
+                        <span>+54 3487 123456</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <path d="M22 6l-10 7L2 6"/>
+                        </svg>
+                        <span>info@pfzsolar.com.ar</span>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form animate-on-scroll" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre completo</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Empresa / Organización</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">PFZ</span>
+                        <span class="logo-solar">SOLAR</span>
+                    </a>
+                    <p class="footer-tagline">Parque Fotovoltaico Zárate</p>
+                    <p class="footer-description">
+                        Cooperativa de Electricidad y Servicios Anexos Ltda. de Zárate. Desde 1935 construyendo comunidad.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h5>Enlaces</h5>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#proyecto">El Proyecto</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#valores">Valores</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Marco Regulatorio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PFZ Solar - Cooperativa Eléctrica de Zárate. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
